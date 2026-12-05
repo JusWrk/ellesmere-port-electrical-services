@@ -1,0 +1,14 @@
+ELLESMERE PORT ELECTRICAL SERVICES - FULL SITE - 5 December 2026
+
+Your repository: JusWrk/ellesmere-port-electrical-services
+Your existing default branch is named root.
+
+1. Extract this ZIP. Upload its CONTENTS, not the ZIP itself or its outer folder, to the root directory of your repository on the root branch.
+2. Keep index.html, the JavaScript/CSS files and the assets folder alongside each other. Upload all files inside assets. You can upload in batches if needed.
+3. COMMIT the uploaded files.
+4. In repository Settings > Pages, choose Deploy from a branch, branch root, folder / (root), and Save.
+5. Wait for GitHub Pages deployment to finish, then visit https://juswrk.github.io/ellesmere-port-electrical-services/
+
+Includes the supplied teal EP logo throughout the site and PDF quotations; updated business name, site metadata, enquiries and contact wording; new teal fuseboard package cards; all latest cable supply/install features and termination prices; no enforced extra-metre cable rule.
+
+The old Juswrk preview has not been overwritten. This package is for the new repository.
