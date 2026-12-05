@@ -899,38 +899,38 @@ export const data = {
     },
     {
       "ways": 16,
-      "price": 1480.0,
-      "basePrice": 1160.0,
+      "price": 1465.0,
+      "basePrice": 1145.0,
       "testingCertification": 320
     },
     {
       "ways": 17,
-      "price": 1670.0,
-      "basePrice": 1330.0,
+      "price": 1640.0,
+      "basePrice": 1300.0,
       "testingCertification": 340
     },
     {
       "ways": 18,
-      "price": 1800.0,
-      "basePrice": 1440.0,
+      "price": 1755.0,
+      "basePrice": 1395.0,
       "testingCertification": 360
     },
     {
       "ways": 19,
-      "price": 1930.0,
-      "basePrice": 1550.0,
+      "price": 1870.0,
+      "basePrice": 1490.0,
       "testingCertification": 380
     },
     {
       "ways": 20,
-      "price": 2060.0,
-      "basePrice": 1660.0,
+      "price": 1985.0,
+      "basePrice": 1585.0,
       "testingCertification": 400
     },
     {
       "ways": 21,
-      "price": 2190.0,
-      "basePrice": 1770.0,
+      "price": 2100.0,
+      "basePrice": 1680.0,
       "testingCertification": 420
     }
   ],

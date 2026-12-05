@@ -1,0 +1,8 @@
+FUSEBOARD ARTWORK UPDATE - 5 December 2026
+All 4-21-way images retain the closed enclosure with EPES branding on the lid,
+include the supplied wiring photo with an EPES watermark, and show precisely
+numbered circuit modules. SPD and main switch are additional to circuit ways.
+The photograph is a real example installation; illustrations are indicative.
+The revised fuseboard prices are unchanged from the previous update.
+Upload the full site ZIP contents to the repository root, including assets, and commit.
+The images-only ZIP replaces artwork but does not update website code or prices.

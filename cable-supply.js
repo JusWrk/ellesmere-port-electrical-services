@@ -1,5 +1,5 @@
-import {data} from './data.js?v=20261205-epes';
-import {cableCatalogue} from './cable-catalogue.js?v=20261205-epes';
+import {data} from './data.js?v=20261205-epes-wiring';
+import {cableCatalogue} from './cable-catalogue.js?v=20261205-epes-wiring';
 export {cableCatalogue};
 export const cableRanges=[
  {id:'twin',name:'Twin & Earth',description:'Flat PVC cable for fixed wiring, with an uninsulated circuit protective conductor. Choose twin & earth or 3-core & earth.',guidance:[['Best suited to','General fixed wiring for lighting and power inside buildings, commonly concealed within walls, floors and ceilings.'],['Typical installation','Clipped directly inside the building, or run in suitable conduit or trunking where protection is needed.'],['Outdoor preference','For a protected outdoor section, we check that the supplied cable is suitable for the conditions and use appropriate weather-resistant conduit. Standard grey Twin & Earth is not our choice for exposed garden runs or direct burial; conduit alone does not establish suitability for a wet or buried route.']],use:'Fixed wiring · indoor circuits',image:'assets/cable-category-twin.jpg'},

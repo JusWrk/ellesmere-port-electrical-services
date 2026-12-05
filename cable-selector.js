@@ -1,4 +1,4 @@
-import {cableRanges,cableCatalogue,cableById,addCableCut,cableDeliveryDetails,cableTerminations,cableInstallationMethods,cableCosts,validCableItem} from './cable-supply.js?v=20261205-epes';
+import {cableRanges,cableCatalogue,cableById,addCableCut,cableDeliveryDetails,cableTerminations,cableInstallationMethods,cableCosts,validCableItem} from './cable-supply.js?v=20261205-epes-wiring';
 export function loadCurrent(watts,phase='single',powerFactor=1){
  if(!Number.isFinite(watts)||watts<0||!['single','three'].includes(phase)||!Number.isFinite(powerFactor)||powerFactor<0.1||powerFactor>1)throw new Error('Enter a valid electrical input load and power factor.');
  return watts/((phase==='three'?Math.sqrt(3)*400:230)*powerFactor);

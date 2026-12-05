@@ -1,21 +1,21 @@
-import {mountCableSelector} from './cable-selector.js?v=20261205-epes';
-import {cableById,cableDeliveryDetails,isCableSupplyOnly} from './cable-supply.js?v=20261205-epes';
-import {outdoorRouteStatus} from './outdoor-routes.js?v=20261205-epes';
-import {scopeInfoHref} from './scope-info.js?v=20261205-epes';
-import {fireWorkAreas,validCustomWorkArea,hasFireWork,workAreaChoices,workAreaMode,rewireWorkArea} from './work-areas.js?v=20261205-epes';
-import {kitchenIds,kitchenBases,kitchenItems,replaceKitchenItems,kitchenPictures} from './kitchen-fire.js?v=20261205-epes';
-import {gateId,gateArea,replaceGateItem} from './gates.js?v=20261205-epes';
-import {replaceCctvItems,cctvCameraId,cctvStorageId} from './cctv.js?v=20261205-epes';
-import {securityServices} from './security.js?v=20261205-epes';
-import {smokeDetectorIds,replaceSmokePlan,removeSmokeRoom} from './domestic-smoke.js?v=20261205-epes';
-import {roomPoints,pointLabel,emptyRoom,validRoom,roomSummary,roomPrice,roomPriceBasis,heatingPrice,rewireTotalLabel,rewireCircuits,rewireCircuitSummary,roomWorkArea} from './rewire.js?v=20261205-epes';
-import {projectProgress} from './progress.js?v=20261205-epes';
-import {attendanceRequest,attendanceError} from './acceptance.js?v=20261205-epes';
-import {indoorSocketIds,outdoorIds,socketIds,isLightingItem,securityLightIds,addProjectSelection,removeProjectSelection} from './project-options.js?v=20261205-epes';
-import { lightingGroups, fanItems, lightingItemIds } from './lighting.js?v=20261205-epes';
-import { buildQuotePdf } from './quote-pdf.js?v=20261205-epes';
-import { data } from './data.js?v=20261205-epes';
-import { example, validState, itemDetails, calculate, routeMix, money, jobDetails, quoteItems, normaliseProject, quotationBlocks, selectedRoomWorkArea } from './model.js?v=20261205-epes';
+import {mountCableSelector} from './cable-selector.js?v=20261205-epes-wiring';
+import {cableById,cableDeliveryDetails,isCableSupplyOnly} from './cable-supply.js?v=20261205-epes-wiring';
+import {outdoorRouteStatus} from './outdoor-routes.js?v=20261205-epes-wiring';
+import {scopeInfoHref} from './scope-info.js?v=20261205-epes-wiring';
+import {fireWorkAreas,validCustomWorkArea,hasFireWork,workAreaChoices,workAreaMode,rewireWorkArea} from './work-areas.js?v=20261205-epes-wiring';
+import {kitchenIds,kitchenBases,kitchenItems,replaceKitchenItems,kitchenPictures} from './kitchen-fire.js?v=20261205-epes-wiring';
+import {gateId,gateArea,replaceGateItem} from './gates.js?v=20261205-epes-wiring';
+import {replaceCctvItems,cctvCameraId,cctvStorageId} from './cctv.js?v=20261205-epes-wiring';
+import {securityServices} from './security.js?v=20261205-epes-wiring';
+import {smokeDetectorIds,replaceSmokePlan,removeSmokeRoom} from './domestic-smoke.js?v=20261205-epes-wiring';
+import {roomPoints,pointLabel,emptyRoom,validRoom,roomSummary,roomPrice,roomPriceBasis,heatingPrice,rewireTotalLabel,rewireCircuits,rewireCircuitSummary,roomWorkArea} from './rewire.js?v=20261205-epes-wiring';
+import {projectProgress} from './progress.js?v=20261205-epes-wiring';
+import {attendanceRequest,attendanceError} from './acceptance.js?v=20261205-epes-wiring';
+import {indoorSocketIds,outdoorIds,socketIds,isLightingItem,securityLightIds,addProjectSelection,removeProjectSelection} from './project-options.js?v=20261205-epes-wiring';
+import { lightingGroups, fanItems, lightingItemIds } from './lighting.js?v=20261205-epes-wiring';
+import { buildQuotePdf } from './quote-pdf.js?v=20261205-epes-wiring';
+import { data } from './data.js?v=20261205-epes-wiring';
+import { example, validState, itemDetails, calculate, routeMix, money, jobDetails, quoteItems, normaliseProject, quotationBlocks, selectedRoomWorkArea } from './model.js?v=20261205-epes-wiring';
 const $ = id => document.getElementById(id);
 const defaultRouteIntro=$('route-intro').textContent;
 const servicePhotos = {
@@ -274,8 +274,8 @@ function renderSelection() {
   if(board) {
     for(const b of $('board-sizes').children)b.setAttribute('aria-pressed',String(Number(b.dataset.ways)===boardSize));
     $('prev-board').disabled=boardSize===4;$('next-board').disabled=boardSize===21;
-    $('board-poster').src='assets/domestic-fuseboard.jpg';$('poster-link').href='assets/domestic-fuseboard.jpg';$('board-package-title').textContent=`${boardSize}-way fuseboard replacement`;$('board-package-price').textContent=money(data.boards.find(b=>b.ways===boardSize).price);
-    $('board-poster').alt=`Example fuseboard installation; selected package ${boardSize} ways`;$('board-name').textContent=`${boardSize} protected circuits`;
+    $('board-poster').src=`assets/${boardSize}-way.jpg`;$('poster-link').href=`assets/${boardSize}-way.jpg`;
+    $('board-poster').alt=`${boardSize}-way fuseboard replacement, ${money(data.boards.find(b=>b.ways===boardSize).price)}, supplied, installed, tested and certified; branded closed enclosure, example installation wiring and numbered circuit-module illustration`;$('board-name').textContent=`${boardSize} protected circuits`;
   } else if(dropdown){
     $('power-choice').replaceChildren();
     for(const f of fittingList()){

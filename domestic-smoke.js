@@ -1,4 +1,4 @@
-import {data} from './data.js?v=20261205-epes';
+import {data} from './data.js?v=20261205-epes-wiring';
 export const smokeDetectorIds=['41','42','43','46','44'];
 export const smokeCircuitId='45';
 const systemKey=name=>(name||'').trim().toLowerCase();
